@@ -20,7 +20,6 @@ Library
     applicative-extras,
     base >= 3 && <5,
     bytestring,
-    debian >= 2.19,
     mirror >= 1.1.3,
     directory,
     sr-utils,
